@@ -1,1 +1,3 @@
-# Welcome to the EMPTI wiki!
+Welcome to the EMPTI wiki!
+
+This wiki describes the architecture, setup, and usage of EMPTI. 
