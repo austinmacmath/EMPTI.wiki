@@ -1,0 +1,1 @@
+This page illustrates how a participant should progress through the program. 
