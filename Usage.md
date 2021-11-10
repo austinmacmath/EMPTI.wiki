@@ -10,3 +10,8 @@ This section should describe what researchers can manipulate and change in order
 ## Predictive Text Algorithm
 * change the entire model
 * change the text corpus
+
+# Metrics Collected
+* reaction time
+* user responses
+* user behavior to predictive text
