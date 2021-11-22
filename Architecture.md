@@ -6,6 +6,6 @@ EMPTI is a web application built with the [Express](https://expressjs.com/) fram
 
 # Frontend
 ### Directories
-* [views](https://github.com/austinmacmath/EMPTI/tree/master/views): contains all `.jade` files used to render HTML.
-* 
+* [views](https://github.com/austinmacmath/EMPTI/tree/master/views): Contains all `.jade` files used to render HTML.
+* [public/javascripts](https://github.com/austinmacmath/EMPTI/tree/master/public/javascripts): Contains client-side `.js` files. Each JavaScript file corresponds to a `.jade` file of the same name.
 # Backend
