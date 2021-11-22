@@ -5,8 +5,10 @@ This section is meant to describe the technical details of how EMPTI is designed
 EMPTI is a web application built with the [Express](https://expressjs.com/) framework. [Jade](https://jade-lang.com/) is used as the template engine and [PostgreSQL](https://www.postgresql.org/) is used for data storage. 
 
 # Frontend
-The frontend consists of Jade template files, their corresponding JavaScript files, and their corresponding stylesheets. The code and for [Predictionary](https://github.com/asterics/predictionary), the word prediction library used in EMPTI, lives in the frontend as well and can be found in [email.js](https://github.com/austinmacmath/EMPTI/blob/master/public/javascripts/email.js), [jquery-3.4.1.min.js](https://github.com/austinmacmath/EMPTI/blob/master/public/javascripts/jquery-3.4.1.min.js), and [lz-string.min.js](https://github.com/austinmacmath/EMPTI/blob/master/public/javascripts/lz-string.min.js). This code lives in the frontend rather than the backend so that the client doesn't have to send a request to the server every time a word needs to be predicted. 
-### 
+The frontend consists of Jade template files, their corresponding JavaScript files, and their corresponding stylesheets. 
+
+The code and for [Predictionary](https://github.com/asterics/predictionary), the word prediction library used in EMPTI, lives in the frontend as well and can be found in [email.js](https://github.com/austinmacmath/EMPTI/blob/master/public/javascripts/email.js), [jquery-3.4.1.min.js](https://github.com/austinmacmath/EMPTI/blob/master/public/javascripts/jquery-3.4.1.min.js), and [lz-string.min.js](https://github.com/austinmacmath/EMPTI/blob/master/public/javascripts/lz-string.min.js). This code lives in the frontend rather than the backend to avoid client requests to the server every time a word needs to be processed by Predictionary. 
+
 ### Directories
 * [views](https://github.com/austinmacmath/EMPTI/tree/master/views): Contains all `.jade` files used to render HTML.
 * [public/javascripts](https://github.com/austinmacmath/EMPTI/tree/master/public/javascripts): Contains client-side `.js` files. Each JavaScript file corresponds to a `.jade` file of the same name.
