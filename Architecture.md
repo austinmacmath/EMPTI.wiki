@@ -5,7 +5,7 @@ This section is meant to describe the technical details of how EMPTI is designed
 EMPTI is a web application built with the [Express](https://expressjs.com/) framework. [Jade](https://jade-lang.com/) is used as the template engine and [PostgreSQL](https://www.postgresql.org/) is used for data storage. 
 
 # Frontend
-### Paths
+### Directories
 * [views](https://github.com/austinmacmath/EMPTI/tree/master/views): Contains all `.jade` files used to render HTML.
 * [public/javascripts](https://github.com/austinmacmath/EMPTI/tree/master/public/javascripts): Contains client-side `.js` files. Each JavaScript file corresponds to a `.jade` file of the same name.
 * [public/stylesheets](https://github.com/austinmacmath/EMPTI/tree/master/public/stylesheets): Contains all `.css` files. Each CSS file corresponds to multiple `.jade` files of similar name.
@@ -13,5 +13,7 @@ EMPTI is a web application built with the [Express](https://expressjs.com/) fram
 * [public/dictionaries](https://github.com/austinmacmath/EMPTI/tree/master/public/dictionaries): Contains text corpora used to train Predictionary.
 
 # Backend
-### Paths
-* [routes/index.js](https://github.com/austinmacmath/EMPTI/blob/master/routes/index.js): Contains routes for GET and POST requests for EMPTI.
+### Directories
+* [routes/index.js](https://github.com/austinmacmath/EMPTI/blob/master/routes/index.js): Routes for GET and POST requests for EMPTI.
+### Database
+* [synergy_dump.sql](https://github.com/austinmacmath/EMPTI/blob/master/synergy_dump.sql): SQL for database table creation and default email prompt insertion.
