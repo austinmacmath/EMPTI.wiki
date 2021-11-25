@@ -25,24 +25,24 @@ The backend consists of router code located in the server and a database.
 ## Database
 * [synergy_dump.sql](https://github.com/austinmacmath/EMPTI/blob/master/synergy_dump.sql): SQL for database table creation and default email prompt insertion.
 ### Tables
-* dprime: 
-* email_prompts:
-* manipulation_check_1:
-* manipulation_check_2: 
-* participants:
-* questionnaire_1:
-* questionnaire_2:
-* questionnaire_3:
-* questionnaire_4:
-* questionnaire_5:
-* questionnaire_6:
-* responses:
-* survey_1:
-* survey_2:
-* survey_3:
-* survey_4:
-* survey_5:
-* survey_6:
+* dprime: user reactions to predictive text suggestions
+* email_prompts: text based experimental stimulation directed towards the user
+* manipulation_check_1: user responses to the first manipulation check
+* manipulation_check_2: user responses to the second manipulation check
+* participants: users of EMPTI
+* questionnaire_1: user responses to the first writing habits questionnaire
+* questionnaire_2: user responses to the second writing habits questionnaire
+* questionnaire_3: user responses to the third writing habits questionnaire
+* questionnaire_4: user responses to the fourth writing habits questionnaire
+* questionnaire_5: user responses to the fifth writing habits questionnaire
+* questionnaire_6: user responses to the sixth writing habits questionnaire
+* responses: user responses to text based experimental stimulation
+* survey_1: user responses to the first survey
+* survey_2: user responses to the second survey
+* survey_3: user responses to the third survey
+* survey_4: user responses to the fourth survey
+* survey_5: user responses to the fifth survey
+* survey_6: user responses to the sixth survey
 * survey_gen_1:
 * survey_gen_2:
 * survey_gen_3:
