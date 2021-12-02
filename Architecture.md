@@ -38,11 +38,11 @@ The backend consists of router code located in the server and a database.
 * questionnaire_6: user responses to the sixth writing habits questionnaire
 * responses: user responses to text based experimental stimulation
 * survey_1: user responses to the first set of survey questions for the Smart Predictor algorithm and the CS Predictor algorithm
-* survey_2: user responses to the second set survey questions for the Smart Predictor algorithm and the CS Predictor algorithm
-* survey_3: user responses to the third set survey questions for the Smart Predictor algorithm and the CS Predictor algorithm
-* survey_4: user responses to the fourth set survey questions for the Smart Predictor algorithm and the CS Predictor algorithm
-* survey_5: user responses to the fifth set survey questions for the Smart Predictor algorithm and the CS Predictor algorithm
-* survey_6: user responses to the sixth set survey questions for the Smart Predictor algorithm and the CS Predictor algorithm
+* survey_2: user responses to the second set of survey questions for the Smart Predictor algorithm and the CS Predictor algorithm
+* survey_3: user responses to the third set of survey questions for the Smart Predictor algorithm and the CS Predictor algorithm
+* survey_4: user responses to the fourth set of survey questions for the Smart Predictor algorithm and the CS Predictor algorithm
+* survey_5: user responses to the fifth set of survey questions for the Smart Predictor algorithm and the CS Predictor algorithm
+* survey_6: user responses to the sixth set of survey questions for the Smart Predictor algorithm and the CS Predictor algorithm
 * survey_gen_1: user responses to the first set of general survey questions
 * survey_gen_2: user responses to the second set of general survey questions
 * survey_gen_3: user responses to the third set of general survey questions
