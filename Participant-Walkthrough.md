@@ -48,6 +48,14 @@ After the second tutorial and a brief transition, the participant continues to a
 <img src="https://github.com/austinmacmath/EMPTI/blob/master/empti_screenshots/email_1.png" width="950px" height="1142px" alt="email_1">
 
 ### Manipulation Check 2
-After completing the second set of four emails, a second manipulation check verifies that the participant understands which condition was completed in the previous session. Unlike [Manipulation Check 1](#Manipulation-Check-1), this check occurs after completion of the second email set, not before it. 
+After completing the second set of four emails, a second manipulation check verifies that the participant understands which condition was completed in the previous session. Unlike [Manipulation Check 1](#Manipulation-Check-1), this check occurs after completion of the second email set, not before it. Additionally, the participant is not sent back to the previous page if they answer incorrectly. 
 
 <img src="https://github.com/austinmacmath/EMPTI/blob/master/empti_screenshots/manipulation_check_2.png" width="950px" height="702px" alt="manipulation_check_2">
+
+### Survey Set 2
+After completing the second set of four email responses, EMPTI prompts the user to answer a series of survey questions about the particular condition which was completed. The questions are identical to [Survey Set 1](#Survey-Set-1) except for the condition in question. 
+
+<img src="https://github.com/austinmacmath/EMPTI/blob/master/empti_screenshots/survey_2.png" width="950px" height="702px" alt="survey_2">
+
+
+
