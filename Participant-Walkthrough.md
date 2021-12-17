@@ -28,7 +28,7 @@ On a successful submission of the previous manipulation check, the participant a
 <img src="https://github.com/austinmacmath/EMPTI/blob/master/empti_screenshots/email_0.png" width="950px" height="1058px" alt="email_0">
 
 ### Survey Set 1
-After completing the first set of 4 email responses, EMPTI prompts the user to answer a series of survey questions about the particular condition which was completed. 
+After completing the first set of four email responses, EMPTI prompts the user to answer a series of survey questions about the particular condition which was completed. 
 
 <img src="https://github.com/austinmacmath/EMPTI/blob/master/empti_screenshots/survey_1.png" width="950px" height="702px" alt="survey_1">
 
@@ -46,3 +46,8 @@ This tutorial introduces the second condition of EMPTI (in this case, Smart Pred
 After the second tutorial and a brief transition, the participant continues to a series of four email prompts, identical to [Email Set 1](#Email-Set-1) except for stylistic elements. 
 
 <img src="https://github.com/austinmacmath/EMPTI/blob/master/empti_screenshots/email_1.png" width="950px" height="1142px" alt="email_1">
+
+### Manipulation Check 2
+After completing the second set of four emails, a second manipulation check verifies that the participant understands which condition was completed in the previous session. Unlike [Manipulation Check 1](#Manipulation-Check-1), this check occurs after completion of the second email set, not before it. 
+
+<img src="https://github.com/austinmacmath/EMPTI/blob/master/empti_screenshots/manipulation_check_2.png" width="950px" height="702px" alt="manipulation_check_2">
