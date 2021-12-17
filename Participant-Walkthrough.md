@@ -39,5 +39,5 @@ At this point, the participant has completed all responses under the first condi
 
 
 ### Tutorial 2
-This tutorial introduces the second condition of EMPTI (in this case, Smart Predictor). It is identical to [Tutorial 1](https://github.com/austinmacmath/EMPTI/wiki/Participant-Walkthrough#tutorial-1) except for stylistic elements. 
+This tutorial introduces the second condition of EMPTI (in this case, Smart Predictor). It is identical to [Tutorial 1](#tutorial-1) except for stylistic elements. 
 
