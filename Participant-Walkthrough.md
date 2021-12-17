@@ -5,16 +5,21 @@ The participant first encounters a consent page and a series of introductory par
 ### Writing Habit Questionnaire
 Then, the participants begin interacting with EMPTI by completing a series of writing habit questionnaires, the first of which is shown below. 
 
-<img src="https://github.com/austinmacmath/EMPTI/blob/master/empti_screenshots/questionnaire_1.png" width="574px" height="425px" alt="questionnaire_1">
+<img src="https://github.com/austinmacmath/EMPTI/blob/master/empti_screenshots/questionnaire_1.png" width="950px" height="703px" alt="questionnaire_1">
 
 ### Loading
 After completing the writing habit questionnaires, a loading page is rendered, which informs the participant that Smart Predictor is using the responses from the previous questionnaires to compute a personalized writing suggestion model. Note: the model is not actually being trained at this stage. The page simply makes the participant wait for 10 seconds. 
 
-<img src="https://github.com/austinmacmath/EMPTI/blob/master/empti_screenshots/loading.png" width="574px" height="425" alt="questionnaire_1">
+<img src="https://github.com/austinmacmath/EMPTI/blob/master/empti_screenshots/loading.png" width="950px" height="703px" alt="loading">
 
 ### Tutorial
-After loading, the participant will encounter the tutorial for one of two conditions: Smart Predictor or CS Predictor. In this example, the tutorial for CS Predictor is presented. The tutorial simply describes the mechanics of EMPTI's text prediction algorithm and provides the participant with a sandbox to explore its functionality. Functionally, the tutorial page is identical to the real data collection page; however, the tutorial page doesn't collect and store any data. 
+After loading, the participant will encounter the tutorial for one of two conditions: Smart Predictor or CS Predictor. In this example, the tutorial for CS Predictor is presented. The tutorial simply describes the context of the current condition and provides the participant with a sandbox to explore the mechanics of EMPTI. Functionally, the tutorial page is identical to the live data collection page; however, the tutorial page doesn't collect and store any data. 
 
-<img src="https://github.com/austinmacmath/EMPTI/blob/master/empti_screenshots/tutorial_0.png" width="574px" height="657px" alt="questionnaire_1">
+<img src="https://github.com/austinmacmath/EMPTI/blob/master/empti_screenshots/tutorial_0.png" width="950px" height="1087px" alt="tutorial_0">
+
+### Manipulation Check
+After completing the tutorial, the participant progresses past a brief transition page to arrive at a manipulation check. This check verifies that the participant understands which condition they are completing in the next session. 
+
+<img src="https://github.com/austinmacmath/EMPTI/blob/master/empti_screenshots/manipulation_check_1.png" width="950px" height="702px" alt="manipulation_check_1">
 
 
