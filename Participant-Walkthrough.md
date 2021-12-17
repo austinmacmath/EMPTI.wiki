@@ -58,7 +58,9 @@ After completing the second set of four email responses, EMPTI prompts the user 
 <img src="https://github.com/austinmacmath/EMPTI/blob/master/empti_screenshots/survey_2.png" width="950px" height="702px" alt="survey_2">
 
 ### Survey Set 3
-After completing Survey Set 2, the participant has completed all responses under the second condition. Survey Set 3 poses questions surrounding general knowledge of algorithms. 
+After completing Survey Set 2, the participant has completed all responses under the second condition. Survey Set 3 poses questions surrounding general knowledge of algorithms, participant behavior, and demographics information.
 
 <img src="https://github.com/austinmacmath/EMPTI/blob/master/empti_screenshots/survey_3.png" width="950px" height="1456px" alt="survey_3">
 
+### Mechanical Turk
+Once the third survey set is complete, the participant is presented with instructions on how to record completion in Mechanical Turk. At this point, the participant is finished with the experiment. 
