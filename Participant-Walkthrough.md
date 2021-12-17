@@ -12,17 +12,32 @@ After completing the writing habit questionnaires, a loading page is rendered, w
 
 <img src="https://github.com/austinmacmath/EMPTI/blob/master/empti_screenshots/loading.png" width="950px" height="703px" alt="loading">
 
-### Tutorial
+### Tutorial 1
 After loading, the participant will encounter the tutorial for one of two conditions: Smart Predictor or CS Predictor. In this example, the tutorial for CS Predictor is presented. The tutorial simply describes the context of the current condition and provides the participant with a sandbox to explore the mechanics of EMPTI. Functionally, the tutorial page is identical to the live data collection page; however, the tutorial page doesn't collect and store any data. 
 
 <img src="https://github.com/austinmacmath/EMPTI/blob/master/empti_screenshots/tutorial_0.png" width="950px" height="1087px" alt="tutorial_0">
 
-### Manipulation Check
+### Manipulation Check 1
 After completing the tutorial, the participant progresses past a brief transition page to arrive at a manipulation check. This check verifies that the participant understands which condition they are completing in the next session. For this manipulation check, if the participant submits an incorrect answer (in this case the correct answer is CS Predictor), EMPTI will send the participant back to the previous page and have them try again. 
 
 <img src="https://github.com/austinmacmath/EMPTI/blob/master/empti_screenshots/manipulation_check_1.png" width="950px" height="702px" alt="manipulation_check_1">
 
-### Email
+### Email Set 1
 On a successful submission of the previous manipulation check, the participant advances to a series of four live email pages, where EMPTI tracks and stores user behavior data. Since the participant was presented with the tutorial for CS Predictor, the participant will progress through four CS Predictor email pages, each with different text prompts. 
 
 <img src="https://github.com/austinmacmath/EMPTI/blob/master/empti_screenshots/email_0.png" width="950px" height="1058px" alt="email_0">
+
+### Survey Set 1
+After completing the first set of 4 email responses, EMPTI prompts the user to answer a series of survey questions about the particular condition which was completed. 
+
+<img src="https://github.com/austinmacmath/EMPTI/blob/master/empti_screenshots/survey_1.png" width="950px" height="702px" alt="survey_1">
+
+### Break
+At this point, the participant has completed all responses under the first condition (CS Predictor). EMPTI allows the participant a 60 second break before progressing to the second condition (Smart Predictor). If no action is taken before the timer runs out, the window will automatically continue to the next page. 
+
+<img src="https://github.com/austinmacmath/EMPTI/blob/master/empti_screenshots/break.png" width="950px" height="702px" alt="break">
+
+
+### Tutorial 2
+This tutorial introduces the second condition of EMPTI (in this case, Smart Predictor). Functionally, this tutorial is identical to Tutorial 1
+
