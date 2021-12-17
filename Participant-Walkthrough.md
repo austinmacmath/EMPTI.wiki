@@ -37,7 +37,7 @@ At this point, the participant has completed all responses under the first condi
 
 <img src="https://github.com/austinmacmath/EMPTI/blob/master/empti_screenshots/break.png" width="950px" height="702px" alt="break">
 
-
 ### Tutorial 2
 This tutorial introduces the second condition of EMPTI (in this case, Smart Predictor). It is identical to [Tutorial 1](#tutorial-1) except for stylistic elements. 
 
+<img src="https://github.com/austinmacmath/EMPTI/blob/master/empti_screenshots/tutorial_1.png" width="950px" height="1213px" alt="tutorial_1">
