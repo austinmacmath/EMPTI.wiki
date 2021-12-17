@@ -18,8 +18,11 @@ After loading, the participant will encounter the tutorial for one of two condit
 <img src="https://github.com/austinmacmath/EMPTI/blob/master/empti_screenshots/tutorial_0.png" width="950px" height="1087px" alt="tutorial_0">
 
 ### Manipulation Check
-After completing the tutorial, the participant progresses past a brief transition page to arrive at a manipulation check. This check verifies that the participant understands which condition they are completing in the next session. 
+After completing the tutorial, the participant progresses past a brief transition page to arrive at a manipulation check. This check verifies that the participant understands which condition they are completing in the next session. For this manipulation check, if the participant submits an incorrect answer (in this case the correct answer is CS Predictor), EMPTI will send the participant back to the previous page and have them try again. 
 
 <img src="https://github.com/austinmacmath/EMPTI/blob/master/empti_screenshots/manipulation_check_1.png" width="950px" height="702px" alt="manipulation_check_1">
 
+### Email
+On a successful submission of the previous manipulation check, the participant advances to a series of four live email pages, where EMPTI tracks and stores user behavior data. Since the participant was presented with the tutorial for CS Predictor, the participant will progress through four CS Predictor email pages, each with different text prompts. 
 
+<img src="https://github.com/austinmacmath/EMPTI/blob/master/empti_screenshots/email_0.png" width="950px" height="1058px" alt="email_0">
