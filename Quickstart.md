@@ -1,1 +1,2 @@
-How to quickstart EMPTI
+## Requirements
+* [Docker](https://www.docker.com/)
