@@ -3,14 +3,19 @@ This page describes how researchers can use and modify EMPTI.
 This section should describe what researchers can manipulate and change in order to study user behavior.
 # Manipulations
 ## User Interface
-* Font
-* Colors
-* Page Layout
+* Font (`style.css`, `minimal.css`)
+* Colors (`style.css`, `minimal.css`)
+* Images
+* Page Layout (`email_0.jade`, `email_1.jade`)
 ## Text Prompts
+* See database sql
 ## Predictive Text Algorithm
-* change the entire model
-* change the text corpus
-
+* GPT
+    * Model Parameters
+* Word Spelling
+## Questionnaire
+## Survey
+* Change questions to measure different things
 # Metrics Collected
 * User Behavior Code
 * Predictive Text Suggestion
