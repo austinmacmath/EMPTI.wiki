@@ -3,10 +3,16 @@ This page describes how researchers can use and modify EMPTI.
 This section should describe what researchers can manipulate and change in order to study user behavior.
 # Manipulations
 ## User Interface
-* Font (`style.css`, `minimal.css`)
-* Colors (`style.css`, `minimal.css`)
-* Images
-* Page Layout (`email_0.jade`, `email_1.jade`)
+* Font 
+    * [style.css](https://github.com/austinmacmath/EMPTI/blob/master/public/stylesheets/style.css)
+    * [minimal.css](https://github.com/austinmacmath/EMPTI/blob/master/public/stylesheets/minimal.css)
+* Colors
+    * [style.css](https://github.com/austinmacmath/EMPTI/blob/master/public/stylesheets/style.css)
+    * [minimal.css](https://github.com/austinmacmath/EMPTI/blob/master/public/stylesheets/minimal.css)
+* [Images](https://github.com/austinmacmath/EMPTI/tree/master/public/images)
+* Page Layout
+    * [email_0.jade](https://github.com/austinmacmath/EMPTI/blob/master/views/email_0.jade)
+    * [email_1.jade](https://github.com/austinmacmath/EMPTI/blob/master/views/email_1.jade)
 ## Text Prompts
 * See database sql
 ## Predictive Text Algorithm
@@ -15,8 +21,20 @@ This section should describe what researchers can manipulate and change in order
 * Word Spelling
     * Currently, all misspelled words are located in [email.js](https://github.com/austinmacmath/EMPTI/blob/master/public/javascripts/email.js#L13-L527)
 ## Questionnaire
+* Change questions to measure different things
+* Questionnaire questions are located in the following:
+    * [questionnaire_1.jade](https://github.com/austinmacmath/EMPTI/blob/master/views/questionnaire_1.jade)
+    * [questionnaire_2.jade](https://github.com/austinmacmath/EMPTI/blob/master/views/questionnaire_2.jade)
+    * [questionnaire_3.jade](https://github.com/austinmacmath/EMPTI/blob/master/views/questionnaire_3.jade)
+    * [questionnaire_4.jade](https://github.com/austinmacmath/EMPTI/blob/master/views/questionnaire_4.jade)
+    * [questionnaire_5.jade](https://github.com/austinmacmath/EMPTI/blob/master/views/questionnaire_5.jade)
+    * [questionnaire_6.jade](https://github.com/austinmacmath/EMPTI/blob/master/views/questionnaire_6.jade)
 ## Survey
 * Change questions to measure different things
+* Survey questions are located in the following:
+    * [survey_1.jade](https://github.com/austinmacmath/EMPTI/blob/master/views/survey_1.jade), [survey_1.js](https://github.com/austinmacmath/EMPTI/blob/master/public/javascripts/survey_1.js)
+    * [survey_2.jade](https://github.com/austinmacmath/EMPTI/blob/master/views/survey_2.jade), [survey_2.js](https://github.com/austinmacmath/EMPTI/blob/master/public/javascripts/survey_2.js)
+
 # Metrics Collected
 * User Behavior Code
 * Predictive Text Suggestion
