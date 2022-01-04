@@ -13,6 +13,7 @@ This section should describe what researchers can manipulate and change in order
 * GPT
     * Model Parameters
 * Word Spelling
+    * Currently, all misspelled words are located in [email.js](https://github.com/austinmacmath/EMPTI/blob/master/public/javascripts/email.js#L13-L527)
 ## Questionnaire
 ## Survey
 * Change questions to measure different things
