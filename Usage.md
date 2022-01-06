@@ -38,6 +38,7 @@ This section should describe what researchers can manipulate and change in order
     * [survey_4.jade](https://github.com/austinmacmath/EMPTI/blob/master/views/survey_4.jade), [survey_4.js](https://github.com/austinmacmath/EMPTI/blob/master/public/javascripts/survey_4.js)
     * [survey_5.jade](https://github.com/austinmacmath/EMPTI/blob/master/views/survey_5.jade), [survey_5.js](https://github.com/austinmacmath/EMPTI/blob/master/public/javascripts/survey_5.js)
     * [survey_6.jade](https://github.com/austinmacmath/EMPTI/blob/master/views/survey_6.jade), [survey_6.js](https://github.com/austinmacmath/EMPTI/blob/master/public/javascripts/survey_6.js)
+    * [survey_gen_1.jade](https://github.com/austinmacmath/EMPTI/blob/master/views/survey_gen_1.jade), [survey_gen_1.js](https://github.com/austinmacmath/EMPTI/blob/master/public/javascripts/survey_gen_1.js)
 
 # Metrics Collected
 * User Behavior Code
