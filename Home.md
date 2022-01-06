@@ -2,4 +2,4 @@
 
 Welcome to the **EMail Predictive Text Imitator (EMPTI)** wiki!
 
-EMPTI is a proof of concept platform to measure and detect automation bias. The platform is implemented as a series of web based mock email clients followed by survey questions. Researchers are able to use and modify the EMPTI framework for their own needs.
+EMPTI is a proof of concept platform to measure and detect automation bias. The platform is implemented as a series of web based mock email clients augmented with predictive text capabilities followed by survey questions. Researchers are able to use and modify the EMPTI framework for their own needs.
