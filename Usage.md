@@ -39,6 +39,18 @@ This section should describe what researchers can manipulate and change in order
     * [survey_5.jade](https://github.com/austinmacmath/EMPTI/blob/master/views/survey_5.jade), [survey_5.js](https://github.com/austinmacmath/EMPTI/blob/master/public/javascripts/survey_5.js)
     * [survey_6.jade](https://github.com/austinmacmath/EMPTI/blob/master/views/survey_6.jade), [survey_6.js](https://github.com/austinmacmath/EMPTI/blob/master/public/javascripts/survey_6.js)
     * [survey_gen_1.jade](https://github.com/austinmacmath/EMPTI/blob/master/views/survey_gen_1.jade), [survey_gen_1.js](https://github.com/austinmacmath/EMPTI/blob/master/public/javascripts/survey_gen_1.js)
+    * [survey_gen_2.jade](https://github.com/austinmacmath/EMPTI/blob/master/views/survey_gen_2.jade), [survey_gen_2.js](https://github.com/austinmacmath/EMPTI/blob/master/public/javascripts/survey_gen_2.js)
+    * [survey_gen_3.jade](https://github.com/austinmacmath/EMPTI/blob/master/views/survey_gen_3.jade), [survey_gen_3.js](https://github.com/austinmacmath/EMPTI/blob/master/public/javascripts/survey_gen_3.js)
+    * [survey_gen_4.jade](https://github.com/austinmacmath/EMPTI/blob/master/views/survey_gen_4.jade), [survey_gen_4.js](https://github.com/austinmacmath/EMPTI/blob/master/public/javascripts/survey_gen_4.js)
+    * [survey_gen_5.jade](https://github.com/austinmacmath/EMPTI/blob/master/views/survey_gen_5.jade), [survey_gen_5.js](https://github.com/austinmacmath/EMPTI/blob/master/public/javascripts/survey_gen_5.js)
+    * [survey_gen_6.jade](https://github.com/austinmacmath/EMPTI/blob/master/views/survey_gen_6.jade), [survey_gen_6.js](https://github.com/austinmacmath/EMPTI/blob/master/public/javascripts/survey_gen_6.js)
+    * [survey_gen_7.jade](https://github.com/austinmacmath/EMPTI/blob/master/views/survey_gen_7.jade), [survey_gen_7.js](https://github.com/austinmacmath/EMPTI/blob/master/public/javascripts/survey_gen_7.js)
+
+
+
+
+
+
 
 # Metrics Collected
 * User Behavior Code
