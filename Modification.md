@@ -16,8 +16,8 @@ This section should describe what researchers can manipulate and change in order
 ## Text Prompts
 * [synergy_dump.sql](https://github.com/austinmacmath/EMPTI/blob/master/db/synergy_dump.sql#L465-L476)
 ## Predictive Text Algorithm
-* GPT
-    * Model Parameters
+* GPT-3 Model Parameters
+    * [index.js](https://github.com/austinmacmath/EMPTI/blob/master/routes/index.js#L1367-L1377)
 * Word Spelling
     * Currently, all misspelled words are located in [email.js](https://github.com/austinmacmath/EMPTI/blob/master/public/javascripts/email.js#L13-L527)
 ## Questionnaire
