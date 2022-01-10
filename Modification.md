@@ -14,7 +14,7 @@ This section should describe what researchers can manipulate and change in order
     * [email_0.jade](https://github.com/austinmacmath/EMPTI/blob/master/views/email_0.jade)
     * [email_1.jade](https://github.com/austinmacmath/EMPTI/blob/master/views/email_1.jade)
 ## Text Prompts
-* See database sql
+* [synergy_dump.sql](https://github.com/austinmacmath/EMPTI/blob/master/db/synergy_dump.sql#L465-L476)
 ## Predictive Text Algorithm
 * GPT
     * Model Parameters
