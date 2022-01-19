@@ -1,4 +1,4 @@
-This page describes how to set up EMPTI. 
+This page describes how to set up EMPTI for development.
 # Requirements
 * [NPM](https://www.npmjs.com/)
 * [Node.js](https://nodejs.org/en/)
@@ -14,5 +14,5 @@ This page describes how to set up EMPTI.
 5. Restore the database dump: `psql empti < synergy_dump.sql`
 
 # Launching the application
-6. Start the application: `DEBUG=empti:* npm start`
-7. Navigate to [localhost:3000](http://localhost3000)
+1. Start the application: `DEBUG=empti:* npm start`
+2. Navigate to [localhost:3000](http://localhost3000)
