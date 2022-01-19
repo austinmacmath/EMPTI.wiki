@@ -12,5 +12,7 @@ This page describes how to set up EMPTI.
 3. Clone this repo: `git@github.com:austinmacmath/EMPTI.git`
 4. Change directories: `cd EMPTI`
 5. Restore the database dump: `psql empti < synergy_dump.sql`
+
+# Launching the application
 6. Start the application: `DEBUG=empti:* npm start`
 7. Navigate to [localhost:3000](http://localhost3000)
