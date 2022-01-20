@@ -6,11 +6,11 @@ This section should describe what researchers can manipulate and change in order
 * Font: Researchers are able to modify font style, size, spacing, weight, etc.
     * [style.css](https://github.com/austinmacmath/EMPTI/blob/master/public/stylesheets/style.css)
     * [minimal.css](https://github.com/austinmacmath/EMPTI/blob/master/public/stylesheets/minimal.css)
-* Colors: Researchers are able to modify the colors of font and webpage elements.
+* Colors & Element Style: Researchers are able to modify the colors of font and webpage elements.
     * [style.css](https://github.com/austinmacmath/EMPTI/blob/master/public/stylesheets/style.css)
     * [minimal.css](https://github.com/austinmacmath/EMPTI/blob/master/public/stylesheets/minimal.css)
 * [Images](https://github.com/austinmacmath/EMPTI/tree/master/public/images)
-* Page Layout: Researchers are able to change the layout of the page and reorganize webpage elements. 
+* Page Layout: Researchers are able to change the layout of the page and reorganize webpage elements, as well as change the introductory instruction messages. 
     * [email_0.jade](https://github.com/austinmacmath/EMPTI/blob/master/views/email_0.jade)
     * [email_1.jade](https://github.com/austinmacmath/EMPTI/blob/master/views/email_1.jade)
 ## Text Prompts: Researchers are able to modify the text stimuli to which users respond.
