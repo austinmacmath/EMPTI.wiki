@@ -3,7 +3,7 @@ This page describes how researchers can use and modify EMPTI.
 This section should describe what researchers can manipulate and change in order to study user behavior.
 # Manipulations
 ## User Interface
-* Font: Researchers are able to modify font style and size.
+* Font: Researchers are able to modify font style, size, spacing, weight, etc.
     * [style.css](https://github.com/austinmacmath/EMPTI/blob/master/public/stylesheets/style.css)
     * [minimal.css](https://github.com/austinmacmath/EMPTI/blob/master/public/stylesheets/minimal.css)
 * Colors: Researchers are able to modify the colors of font and webpage elements.
