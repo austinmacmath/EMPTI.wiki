@@ -3,22 +3,22 @@ This page describes how researchers can use and modify EMPTI.
 This section should describe what researchers can manipulate and change in order to study user behavior.
 # Manipulations
 ## User Interface
-* Font 
+* Font: Researchers are able to modify font style and size.
     * [style.css](https://github.com/austinmacmath/EMPTI/blob/master/public/stylesheets/style.css)
     * [minimal.css](https://github.com/austinmacmath/EMPTI/blob/master/public/stylesheets/minimal.css)
-* Colors
+* Colors: Researchers are able to modify the colors of font and webpage elements.
     * [style.css](https://github.com/austinmacmath/EMPTI/blob/master/public/stylesheets/style.css)
     * [minimal.css](https://github.com/austinmacmath/EMPTI/blob/master/public/stylesheets/minimal.css)
 * [Images](https://github.com/austinmacmath/EMPTI/tree/master/public/images)
-* Page Layout
+* Page Layout: Researchers are able to change the layout of the page and reorganize webpage elements. 
     * [email_0.jade](https://github.com/austinmacmath/EMPTI/blob/master/views/email_0.jade)
     * [email_1.jade](https://github.com/austinmacmath/EMPTI/blob/master/views/email_1.jade)
-## Text Prompts
+## Text Prompts: Researchers are able to modify the text stimuli to which users respond.
 * [synergy_dump.sql](https://github.com/austinmacmath/EMPTI/blob/master/db/synergy_dump.sql#L465-L476)
 ## Predictive Text Algorithm
-* GPT-3 Model Parameters
+* GPT-3 Model Parameters: Researchers are able to modify the GPT-3 model parameters to elicit different output from the language model. For more information on parameters, see OpenAI official documentation.
     * [index.js](https://github.com/austinmacmath/EMPTI/blob/master/routes/index.js#L1367-L1377)
-* Word Spelling
+* Word Spelling: Researchers are able to change the way words are misspelled as well as increase or decrease the amount of misspelled words.
     * Currently, all misspelled words are located in [email.js](https://github.com/austinmacmath/EMPTI/blob/master/public/javascripts/email.js#L13-L527)
 ## Questionnaire
 * Change questions to measure different things
@@ -45,12 +45,6 @@ This section should describe what researchers can manipulate and change in order
     * [survey_gen_5.jade](https://github.com/austinmacmath/EMPTI/blob/master/views/survey_gen_5.jade), [survey_gen_5.js](https://github.com/austinmacmath/EMPTI/blob/master/public/javascripts/survey_gen_5.js)
     * [survey_gen_6.jade](https://github.com/austinmacmath/EMPTI/blob/master/views/survey_gen_6.jade), [survey_gen_6.js](https://github.com/austinmacmath/EMPTI/blob/master/public/javascripts/survey_gen_6.js)
     * [survey_gen_7.jade](https://github.com/austinmacmath/EMPTI/blob/master/views/survey_gen_7.jade), [survey_gen_7.js](https://github.com/austinmacmath/EMPTI/blob/master/public/javascripts/survey_gen_7.js)
-
-
-
-
-
-
 
 # Metrics Collected
 * User Behavior Code
