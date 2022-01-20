@@ -1,3 +1,5 @@
+This page describes how to quickly deploy EMPTI locally and play with its features as a participant. 
+
 ## Requirements
 * [Docker](https://www.docker.com/)
 * [pgAdmin](https://www.pgadmin.org/) (optional)
