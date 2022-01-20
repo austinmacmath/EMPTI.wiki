@@ -13,7 +13,8 @@ This section should describe what researchers can manipulate and change in order
 * Page Layout: Researchers are able to change the layout of the page and reorganize webpage elements, as well as change the introductory instruction messages. 
     * [email_0.jade](https://github.com/austinmacmath/EMPTI/blob/master/views/email_0.jade)
     * [email_1.jade](https://github.com/austinmacmath/EMPTI/blob/master/views/email_1.jade)
-## Text Prompts: Researchers are able to modify the text stimuli to which users respond.
+## Text Prompts
+Researchers are able to modify the text stimuli to which users respond.
 * [synergy_dump.sql](https://github.com/austinmacmath/EMPTI/blob/master/db/synergy_dump.sql#L465-L476)
 ## Predictive Text Algorithm
 * GPT-3 Model Parameters: Researchers are able to modify the GPT-3 model parameters to elicit different output from the language model. For more information on parameters, see OpenAI official documentation.
