@@ -12,6 +12,4 @@ EMPTI (EMail Predictive Text Imitator) is a proof of concept platform to measure
 EMPTI is a web application, and is deployed online by the researcher. Using a web browser (Google Chrome recommended), participants are able to access EMPTI through a common URL provided by the researcher. Multiple participants are able to access EMPTI concurrently through this common URL. As each participant progresses through EMPTI, they are automatically assigned a unique ID which is is tied to them for the duration of the experiment. All user behavior data and survey data collected during the experiment is associated with this ID for storage and analysis.
 
 # About this Wiki
-This wiki is intended to provide a technical overview of EMPTI in order to assist researchers in navigating the platform and modifying it to fit their own needs. 
-
-# About 
+This wiki is intended to provide a technical overview of EMPTI in order to assist researchers in navigating the platform and modifying it to fit their own needs. This wiki describes EMPTI's architecture and file organization, how to set up EMPTI for development, possible modifications, and how to quickly spin up an instance of EMPTI to test existing features.
