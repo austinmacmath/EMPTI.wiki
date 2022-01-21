@@ -2,7 +2,7 @@
 # <img align="left" src="https://github.com/austinmacmath/EMPTI/blob/master/public/images/favicon.ico" width="100px" height="100px" alt="EMPTI"> What is EMPTI?
 
 
-EMPTI (EMail Predictive Text Imitator) is a proof of concept platform to measure and detect automation bias in the context of text based communication. The platform is implemented as two sets of web based mock email clients augmented with predictive text capabilities followed by survey questions. Examples of the different sets are shown in Figure 1 and Figure 2 below. Researchers are able to measure the differences in human behavior between the two sets of mock email clients and gather data through the embedded questionnaires and surveys. In addition, EMPTI provides the framework for researchers to [modify](https://github.com/austinmacmath/EMPTI/wiki/Modification) the two conditions and survey questions for their own needs.  
+EMPTI (EMail Predictive Text Imitator) is a proof of concept platform to measure and detect automation bias in the context of text based communication. The platform is implemented as two sets of web based mock email clients augmented with predictive text capabilities, followed by survey questions. Examples of the different sets are shown in Figure 1 and Figure 2 below. As experiment participants work through these sets, researchers are able to measure the differences in human behavior and gather data through the embedded questionnaires and surveys. In addition, EMPTI provides the framework for researchers to [modify](https://github.com/austinmacmath/EMPTI/wiki/Modification) the two conditions and survey questions for their own needs.  
 
 | <img src="https://github.com/austinmacmath/EMPTI/blob/master/empti_screenshots/email_0.png" width="450px" height="500px" alt="email_0"> | <img src="https://github.com/austinmacmath/EMPTI/blob/master/empti_screenshots/email_1.png" width="415px" height="500px" alt="email_1"> |
 |-----------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------|
@@ -13,6 +13,7 @@ EMPTI (EMail Predictive Text Imitator) is a proof of concept platform to measure
 * [Kylie Delaney](mailto:kyliedelaney@ucsb.edu)
 * [Kristy Hamilton](mailto:kristyhamilton@ucsb.edu)
 * [Laurent Wang](mailto:Hwang02@ucsb.edu)
+
 _Author_: Austin Mac is the primary author of this wiki, and all technical questions and questions about the wiki can be directed to austinmac@ucsb.edu or austinrmac@gmail.com. All other contributors are listed in alphabetical order. 
 
 # How Does EMPTI Work?
