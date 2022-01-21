@@ -9,15 +9,14 @@ EMPTI (EMail Predictive Text Imitator) is a proof of concept platform to measure
 | <p align="center">**Figure 1:** This set of email clients is stripped of most stylistic elements.</p>                                                                                                                                | <p align="center">**Figure 2:** This set of email clients is stylized to look modern and mimic the Gmail client.</p>                                                                                                                                |
 
 ### Contributors
-* [Austin Mac](austinmac@ucsb.edu)
-* [Kylie Delaney](kyliedelaney@ucsb.edu)
-* [Kristy Hamilton](kristyhamilton@ucsb.edu)
+* [Austin Mac](mailto:austinmac@ucsb.edu)
+* [Kylie Delaney](mailto:kyliedelaney@ucsb.edu)
+* [Kristy Hamilton](mailto:kristyhamilton@ucsb.edu)
 * [Laurent Wang](mailto:Hwang02@ucsb.edu)
+_Author_: Austin Mac is the primary author of this wiki, and all technical questions and questions about the wiki can be directed to austinmac@ucsb.edu or austinrmac@gmail.com. All other contributors are listed in alphabetical order. 
 
 # How Does EMPTI Work?
 EMPTI is a web application, and is deployed online by the researcher. Using a web browser (Google Chrome recommended), participants are able to access EMPTI through a common URL provided by the researcher. Multiple participants are able to access EMPTI concurrently through this common URL. As each participant progresses through EMPTI, they are automatically assigned a unique ID which is is tied to them for the duration of the experiment. All user behavior data and survey data collected during the experiment is associated with this ID for storage and analysis.
 
 # About this Wiki
 This wiki is intended to provide a technical overview of EMPTI in order to assist researchers in navigating the platform and modifying it to fit their own needs. This wiki describes EMPTI's [architecture](https://github.com/austinmacmath/EMPTI/wiki/Architecture) and file organization, how to set up EMPTI for [development](https://github.com/austinmacmath/EMPTI/wiki/Development-Setup), possible [modifications](https://github.com/austinmacmath/EMPTI/wiki/Modification), and how to quickly [spin up an instance](https://github.com/austinmacmath/EMPTI/wiki/Local-Quickstart) of EMPTI to test existing features.
-
-**Author:** Austin Mac is the primary author of this wiki, and all technical questions and questions about the wiki can be directed to austinmac@ucsb.edu or austinrmac@gmail.com.
