@@ -1,5 +1,6 @@
 This page describes how to set up EMPTI for development.
 # Requirements
+The following programs must be installed in order to start developing with EMPTI.
 * [NPM](https://www.npmjs.com/)
 * [Node.js](https://nodejs.org/en/)
 * [Express](https://expressjs.com/)
