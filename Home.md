@@ -8,7 +8,8 @@ EMPTI (EMail Predictive Text Imitator) is a proof of concept platform to measure
 | <p align="center">**Figure 1:** This set of email clients is stripped of most stylistic elements.</p>                                                                                                                                | <p align="center">**Figure 2:** This set of email clients is stylized to look modern and mimic the Gmail client.</p>                                                                                                                                |
 
 # How Does EMPTI Work?
-EMPTI is administered through a common web address, defined by the individual who deploys it. Participants can access EMPTI with a desktop web browser through this common web address, and each user is assigned a unique ID as they proceed through the program. Google Chrome is the recommended browser for using EMPTI.
+EMPTI is a web application, and is deployed online by the researcher. Using a web browser (Google Chrome recommended), participants are able to access EMPTI through a common URL provided by the researcher. As the participant progresses through EMPTI, they are automatically assigned a unique ID which is is tied to them for the duration of the experiment. All user behavior data and survey data collected during the experiment is associated with this ID for storage and analysis.
+
 # About this Manual
 
 # About 
