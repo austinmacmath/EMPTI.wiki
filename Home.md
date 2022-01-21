@@ -21,3 +21,7 @@ EMPTI is a web application, and is deployed online by the researcher. Using a we
 
 # About this Wiki
 This wiki is intended to provide a technical overview of EMPTI in order to assist researchers in navigating the platform and modifying it to fit their own needs. This wiki describes EMPTI's [architecture](https://github.com/austinmacmath/EMPTI/wiki/Architecture) and file organization, how to set up EMPTI for [development](https://github.com/austinmacmath/EMPTI/wiki/Development-Setup), possible [modifications](https://github.com/austinmacmath/EMPTI/wiki/Modification), and how to quickly [spin up an instance](https://github.com/austinmacmath/EMPTI/wiki/Local-Quickstart) of EMPTI to test existing features.
+
+The term **participant** describes a user of EMPTI who's behaviors are being studied and recorded. **Researcher** describes a person who is conducting the experiment and studying how others interact with EMPTI.
+
+Credit for the format of this wiki goes to [Platform for Online Group Studies (POGS) User Manual](https://github.com/CCI-MIT/POGS/wiki/Platform-for-Online-Group-Studies-%28POGS%29-User-Manual).
