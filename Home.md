@@ -24,4 +24,4 @@ This wiki is intended to provide a technical overview of EMPTI in order to assis
 
 The term **participant** describes a user of EMPTI who's behaviors are being studied and recorded. **Researcher** describes a person who is conducting the experiment and studying how others interact with EMPTI.
 
-Credit for the format of this wiki goes to [Platform for Online Group Studies (POGS) User Manual](https://github.com/CCI-MIT/POGS/wiki/Platform-for-Online-Group-Studies-%28POGS%29-User-Manual).
+The format of this wiki is inspired by [Platform for Online Group Studies (POGS) User Manual](https://github.com/CCI-MIT/POGS/wiki/Platform-for-Online-Group-Studies-%28POGS%29-User-Manual).
