@@ -31,7 +31,7 @@ Researchers are able to modify the text stimuli to which users respond.
     * [questionnaire_5.jade](https://github.com/austinmacmath/EMPTI/blob/master/views/questionnaire_5.jade)
     * [questionnaire_6.jade](https://github.com/austinmacmath/EMPTI/blob/master/views/questionnaire_6.jade)
 ## Survey
-* Change questions to measure different things
+* Change questions to measure different things. Note: The actual survey questions are located in the corresponding `.js` files so they can be randomized within each page upon display. 
 * Survey questions are located in the following:
     * [survey_1.jade](https://github.com/austinmacmath/EMPTI/blob/master/views/survey_1.jade), [survey_1.js](https://github.com/austinmacmath/EMPTI/blob/master/public/javascripts/survey_1.js)
     * [survey_2.jade](https://github.com/austinmacmath/EMPTI/blob/master/views/survey_2.jade), [survey_2.js](https://github.com/austinmacmath/EMPTI/blob/master/public/javascripts/survey_2.js)
