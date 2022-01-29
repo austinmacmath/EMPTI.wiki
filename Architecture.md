@@ -23,6 +23,7 @@ The backend consists of router code located in the server and a database.
 ## Directories
 * [routes/index.js](https://github.com/austinmacmath/EMPTI/blob/master/routes/index.js): Routes for GET and POST requests for EMPTI.
 ## Database
+Each database table corresponds with a view of the same or similar name for easy data organization and access.
 * [synergy_dump.sql](https://github.com/austinmacmath/EMPTI/blob/master/synergy_dump.sql): SQL for database table creation and default email prompt insertion.
 ### Tables
 * dprime: user reactions to predictive text suggestions
