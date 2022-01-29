@@ -1,6 +1,4 @@
-This page describes how researchers can use and modify EMPTI. 
-
-This section should describe what researchers can manipulate and change in order to study user behavior.
+This section should describe what components of EMPTI researchers can manipulate and change in order to study user behavior.
 # Manipulations
 ## User Interface
 * Font: Researchers are able to modify font style, size, spacing, weight, etc.
