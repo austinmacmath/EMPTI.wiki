@@ -25,7 +25,7 @@ The backend consists of router code located in the server and a database.
 ## Database
 Each database table corresponds with a view of the same or similar name for easy data organization and access.
 * [synergy_dump.sql](https://github.com/austinmacmath/EMPTI/blob/master/synergy_dump.sql): SQL for database table creation and default email prompt insertion.
-### Tables
+### Table Directory
 | Table Name           | Data Description                                                                                                      | Corresponding View                                                                                                                                                               | Corresponding JavaScript                                                                                                 |
 |----------------------|-----------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------|
 | dprime               | user reactions to predictive text suggestions                                                                         | [email_0.jade](https://github.com/austinmacmath/EMPTI/blob/master/views/email_0.jade) <br> [email_1.jade](https://github.com/austinmacmath/EMPTI/blob/master/views/email_1.jade) | [email.js](https://github.com/austinmacmath/EMPTI/blob/master/public/javascripts/email.js)                               |
