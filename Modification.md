@@ -15,7 +15,7 @@ This section should describe the components of EMPTI researchers can manipulate 
 Researchers are able to modify the text stimuli to which users respond.
 * [synergy_dump.sql](https://github.com/austinmacmath/EMPTI/blob/master/db/synergy_dump.sql#L465-L476)
 ## Predictive Text Algorithm
-* GPT-3 Model Parameters: Researchers are able to modify the GPT-3 model parameters to elicit different output from the language model. For more information on parameters, see OpenAI official documentation.
+* GPT-3 Model Parameters: Researchers are able to modify the GPT-3 model parameters to elicit different output from the language model. For more information on parameters, see OpenAI official documentation. _Note:_ GPT-3 is currently only being used in the testing page.
     * [index.js](https://github.com/austinmacmath/EMPTI/blob/master/routes/index.js#L1367-L1377)
 * Word Spelling: Researchers are able to change the way words are misspelled as well as increase or decrease the amount of misspelled words.
     * Currently, all misspelled words are located in [email.js](https://github.com/austinmacmath/EMPTI/blob/master/public/javascripts/email.js#L13-L527)
