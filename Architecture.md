@@ -2,12 +2,14 @@ This section is meant to describe the technical details of how EMPTI is designed
 
 EMPTI is a web application built with the [Express](https://expressjs.com/) framework. [Jade](https://jade-lang.com/) is used as the template engine and [PostgreSQL](https://www.postgresql.org/) is used for data storage. Participants access and interact with EMPTI through the client side. They cannot access their own data from the front end. The server is responsible for storing participant behavior data from the front end to the database. Researchers query data directly from the database.
 
+The client regularly requests and posts data to the server. Besides typical requests for web pages, the client requests user data, metadata, text based experimental stimuli. These data are stored in Postgres, so the server must query from Postgres in order to serve the client. Conversely, the client regularly submits post requests to the server. These post requests include data such as user data and metadata, answers to questionnaires and surveys, responses to experimental stimuli, and reactions to predictive text suggestions. Once the server receives a post request, it executes an insert command to store appropriate data in the database. Client "requests" to Predictionary are instantaneous, since Predictionary lives on the client side. 
+
 ![Architecture Diagram](https://github.com/austinmacmath/EMPTI/blob/master/empti_architecture.png)
 
 # Frontend
 The frontend consists of Jade template files, their corresponding JavaScript files, and their corresponding stylesheets. 
 
-The code and for [Predictionary](https://github.com/asterics/predictionary), the word prediction library used in EMPTI, lives in the frontend as well and can be found in [email.js](https://github.com/austinmacmath/EMPTI/blob/master/public/javascripts/email.js), [jquery-3.4.1.min.js](https://github.com/austinmacmath/EMPTI/blob/master/public/javascripts/jquery-3.4.1.min.js), and [lz-string.min.js](https://github.com/austinmacmath/EMPTI/blob/master/public/javascripts/lz-string.min.js). This code lives in the frontend rather than the backend to avoid client requests to the server every time a word needs to be processed by Predictionary. 
+The code and for [Predictionary](https://github.com/asterics/predictionary), the word prediction library used in EMPTI, lives in the frontend as well and can be found in [email.js](https://github.com/austinmacmath/EMPTI/blob/master/public/javascripts/email.js), [jquery-3.4.1.min.js](https://github.com/austinmacmath/EMPTI/blob/master/public/javascripts/jquery-3.4.1.min.js), and [lz-string.min.js](https://github.com/austinmacmath/EMPTI/blob/master/public/javascripts/lz-string.min.js). This code lives in the frontend rather than the backend to avoid client requests to the server every time a word needs to be processed by Predictionary. Text completion can populate the input with little to no latency.
 
 ## Directories
 * [views](https://github.com/austinmacmath/EMPTI/tree/master/views): Contains all `.jade` files used to render HTML.
