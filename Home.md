@@ -14,7 +14,7 @@ EMPTI (EMail Predictive Text Imitator) is a proof of concept platform used to me
 * [Kristy Hamilton](mailto:kristyhamilton@ucsb.edu)
 * [Laurent Wang](mailto:Hwang02@ucsb.edu)
 
-_Author_: Austin Mac is the primary author of this wiki and primary technical contributor to EMPTI, and all technical questions and questions about the wiki can be directed to austinmac@ucsb.edu or austinrmac@gmail.com. All other contributors are listed in alphabetical order. 
+_Author_: Austin Mac is the primary author of this wiki and primary technical contributor to EMPTI. Technical questions and questions about the wiki can be directed to austinmac@ucsb.edu or austinrmac@gmail.com. All other contributors are listed in alphabetical order. 
 
 # How Does EMPTI Work?
 EMPTI is a web application, and is deployed online by the researcher. Using a web browser (Google Chrome recommended), participants are able to access EMPTI through a common URL provided by the researcher. Multiple participants are able to access EMPTI concurrently through this common URL. As each participant progresses through EMPTI, they are automatically assigned a unique ID which is is tied to them for the duration of the experiment. All user behavior data and survey data collected during the experiment is associated with this ID for storage and analysis.
